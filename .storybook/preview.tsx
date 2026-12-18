@@ -45,7 +45,8 @@ const preview: Preview = {
                     "Settings",
                     "Meta",
                     "Forms",
-                    "Scroll"
+                    "Scroll",
+                    "Overlays"
                 ]
             ] },
         },
